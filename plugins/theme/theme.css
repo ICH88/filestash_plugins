@@ -1,2 +1,4 @@
 /* icons-only plugin: only folder & file icons are changed. */
 /* sidebar keeps its original icons, so no CSS rules are needed. */
+/* grid view: hide the file-extension text overlay; the coloured per-extension icons are shown instead */
+#app .component_thing.view-grid .info_extension { display: none !important; }
