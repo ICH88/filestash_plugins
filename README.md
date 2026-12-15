@@ -41,13 +41,10 @@ You can go in theme.patch/theme.css & archive_viewer.js/archive_viewer.css and c
 The icons are all svg images.  
 
 ## List of plugins
-### theme.zip
--A different visual theme for filestash  
--Icons for multiple file extensions  
--Branding (you can change it, like anything else)  
--Compatible big & small screens    
--Compatible touch screen (touch and hold to select)  
-
+### theme.zip (modified: icons-only)  
+-ONLY changes folder & file icons, nothing else (no theme colors, no branding, no layout/behavior changes)  
+-Custom folder icon (sidebar file tree + new-folder dialog) and custom FILE/FOLDER icons  
+-Per-extension file-type icons (office, pdf, zip, images, video, code, etc.)  
 ### archive_viewer.zip
 -Browse archive files  
 -View non binary files  
