@@ -43,7 +43,7 @@ The icons are all svg images.
 ## List of plugins
 ### theme.zip (modified: icons-only)  
 -ONLY changes folder & file icons, nothing else (no theme colors, no branding, no layout/behavior changes)  
--Custom folder icon (sidebar file tree + new-folder dialog) and custom FILE/FOLDER icons  
+-Custom FILE/FOLDER icons in the main file list (new-item dialog) and per-extension file-type icons; sidebar keeps its original icons  
 -Per-extension file-type icons (office, pdf, zip, images, video, code, etc.)  
 ### archive_viewer.zip
 -Browse archive files  
