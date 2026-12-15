@@ -5,6 +5,7 @@
 - [Icons credits](#icons-credits)
 - [Why did I made them](#why-did-i-made-them)
 - [Customization](#customization)
+- [Icons preview](#icons-preview)
 - [List of plugins](#list-of-plugins)
 - [Docker image compatibility](#docker-image-compatibility)
 - [How to install](#how-to-install)
@@ -39,6 +40,11 @@ For the theme, I wasn't aiming for anything in particular, I changed many times 
 You can change every icons of the plugins and put what you want.  
 You can go in theme.patch/theme.css & archive_viewer.js/archive_viewer.css and change the icons with this format "data:/...".
 The icons are all svg images.  
+
+# Icons preview
+These are the file/folder icons used by the (modified, icons-only) theme plugin.  
+The generic file icon for unrecognized extensions is a blank page in the same style as the rest; the sidebar keeps filestash's original icons.  
+![Icon preview](Preview/icon_grid.png)
 
 ## List of plugins
 ### theme.zip (modified: icons-only)  
