@@ -10,6 +10,8 @@ Based on the original work by [Apoze](https://github.com/Apoze) and the [filesta
 - Per-extension file-type icons (office, pdf, zip, images, video, code, audio, fonts, etc.)
 - The generic icon for unrecognized extensions is a **blank page** in the same style as the rest
 - All icons are **text-free coloured shapes** — filestash's own extension overlay in grid view provides the label
+- The **ZIP/archive icon** keeps the classic design: a yellow folder with the white file inside it
+- The **yellow folder icon** is the original Inkscape-style folder, unchanged
 - The **sidebar keeps filestash's original icons** (untouched)
 - Works in list & grid view, big & small screens
 
@@ -43,6 +45,16 @@ All icons are inline SVG data URIs. To change one, edit the corresponding `"data
 ## Compatibility
 
 Verified against the filestash docker image digest referenced in the original repo (January 2026, tag `6a80725b2116`).
+
+## Changelog
+
+### v1.1
+- Restored the original ZIP/archive icon (yellow folder with the white file inside) — an earlier cleanup pass had emptied it
+- Confirmed the folder icon is byte-identical to the original yellow folder design
+- Rebuilt `theme.zip` and refreshed the icons preview
+
+### v1.0
+- Initial icons-only release: page-style per-extension icons, text-free shapes, lighter corner tints
 
 ## License
 
